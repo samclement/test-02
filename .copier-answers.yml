@@ -7,3 +7,5 @@ database: none
 description: A swhurl app
 frontend: none
 kind: worker
+
+#copier updated
